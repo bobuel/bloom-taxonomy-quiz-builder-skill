@@ -4,7 +4,7 @@ A source-grounded assessment workflow that helps teachers build and review one q
 
 I built this after [BloomGPT](https://chatgpt.com/g/g-qY82hT1eA-bloomgpt) crossed **1,000+ uses**. That signal showed real demand; this skill turns the original prompt experience into a more explicit workflow with teacher choices, per-question checkpoints, answer evidence, and structured output.
 
-[Plugins / Skills](https://aydoon.com/plugins) · [Website](https://aydoon.com/) · [GitHub](https://github.com/bobuel)
+[Website](https://aydoon.com/) · [GitHub](https://github.com/bobuel)
 
 ## Workflow
 
